@@ -1,0 +1,32 @@
+<resources>
+    <string name="view_text_select_gender">Выберите пол:</string>
+
+    <string name="gender_male">Мужской</string>
+    <string name="gender_female">Женский</string>
+
+    <string name="view_text_select_country">Выберите страну:</string>
+
+    <string name="country_au">Австралия</string>
+    <string name="country_br">Бразилия</string>
+    <string name="country_ca">Канада</string>
+    <string name="country_ch">Швейцария</string>
+    <string name="country_de">Германия</string>
+    <string name="country_dk">Дания</string>
+    <string name="country_es">Испания</string>
+    <string name="country_fi">Финляндия</string>
+    <string name="country_fr">Франция</string>
+    <string name="country_gb">Великобритания</string>
+    <string name="country_ie">Ирландия</string>
+    <string name="country_in">Индия</string>
+    <string name="country_ir">Иран</string>
+    <string name="country_mx">Мексика</string>
+    <string name="country_nl">Нидерланды</string>
+    <string name="country_no">Норвегия</string>
+    <string name="country_nz">Новая Зеландия</string>
+    <string name="country_rs">Сербия</string>
+    <string name="country_tr">Турция</string>
+    <string name="country_ua">Украина</string>
+    <string name="country_us">США</string>
+
+    <string name="button_next_search">Создать</string>
+</resources>
